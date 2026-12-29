@@ -1,0 +1,776 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-family: Arial, Helvetica, sans-serif; */
+    font-family: "Poppins", sans-serif;
+}
+
+.hero
+{
+    width: 100%;
+    height: 450px;
+    background-image: url("images/home-hero.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.heading
+{
+    font-size: 60px;
+    color: white;
+    font-weight: bold;
+
+    /* font-family: "Montserrat", sans-serif;
+    color: white;
+    font-size: 52px;
+    font-weight: 800;
+    line-height: 58px; */
+}
+
+.heading span
+{
+    color: orange;
+}
+
+.details
+{
+    color: white;
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+.content
+{
+    padding-top: 5%;
+    padding-left: 5%;
+}
+
+.buttons
+{
+    width: 40%;
+    display: flex;
+    gap: 5%;
+    margin-top: 20px;
+    height: 60px;
+}
+
+ .order,.explore
+{
+    width: 50%;
+    border-radius: 10px;
+    border: 2px solid white;
+    font-size: 20px;
+    font-weight: bold;
+    transition: background-color 0.2s ease; 
+}
+
+ .order
+ {
+background-color: crimson;
+    color: white;
+    
+ }
+
+ .explore
+ {
+    background-color: transparent;
+    color: white;
+ }
+
+ .explore:hover
+ {
+    background-color: white;
+    color: black;
+    transition: background-color 1.2s ease; 
+ }
+
+.order:hover
+  {
+background-color: rgb(133, 12, 36);
+ transition: background-color 1.2s ease; 
+  }
+
+
+  header
+  {
+    width: 100%;
+    height: 75px;
+    background-color: black;
+    /* border: 5px solid green; */
+  }
+
+.hero-navbar
+  {
+    /* border: 2px solid white; */
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding-left: 5%;
+    padding-right: 5%;
+    color: white;
+    height: 100%;
+  }
+
+  .nav-logo img
+  {
+    height: 50px;
+  }
+  
+  .nav-items
+  {
+    /* border: 2px solid red; */
+    width: 500px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .nav-items img
+  {
+    height: 20px;
+  }
+
+  .nav-items a
+  {
+    text-decoration: none;
+    font-size: 15px;
+    color: white;
+    font-weight: bold;
+  }
+
+  .nav-items button
+  {
+    background-color: white;
+    color: black;
+    width: 125px;
+    border-radius: 20px;
+    font-weight: bold;
+    border: 3px solid gray;
+    padding: 10px;
+  }
+
+  .nav-items a:hover
+  {
+    color: #FD5A00;
+
+  }
+
+
+  .feature-header
+  {
+    font-size: 40px;
+    text-align: center;
+    margin-top: 30px;
+    font-weight: bolder;
+    
+  }
+
+  .feature-divider
+  {
+    width: 100px;
+    height: 5px;
+    background-color: #FD5A00;
+    margin: 20px auto;
+  }
+
+  .feature-container
+  {
+    margin: 0 10%;
+    margin-top: 50px;
+    display: flex;
+    /* border: 2px solid red; */
+    justify-content: space-between;
+  }
+  .feature-container .col img
+  {
+    height: 50px;
+    width: 50px;
+  }
+  /* .feature-container .col
+  {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: 1fr 2fr;
+    grid-template-areas: 
+    "item-1 item-2"
+    "item-1 item-3";
+    height: 130px;
+    width: 23%;
+    border: 2px solid black;
+    align-items: center;
+    justify-items: center;
+  } */
+
+  .feature-container .col
+  {
+    display: flex;
+    flex: 1;
+    /* border: 2px solid black; */
+    column-gap: 7%;
+    align-items: center;
+    line-height:20px;
+    /* border-right: 1px solid gray; */
+    /* padding-left: 5%; */
+    margin-right: 3%;
+    
+  }
+
+  .feature-container .col p:first-child
+  {
+    font-weight: bolder;
+    font-size: 20px;
+  }
+
+  .feature-container .col:last-child
+  {
+    border-right: none;
+  }
+
+  footer {
+    background: #111111;
+    color: #ffffff;
+    margin-top: 70px;
+}
+
+/* Main Footer Layout */
+
+.popular-dishes-container {
+    width: 90%;
+    margin: auto;
+    padding: 45px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+/* popular-dishes-containers Columns */
+
+.popular-dishes-container section {
+    width: 20%;
+    padding: 0 22px;
+    border-right: 1px solid rgba(255, 255, 255, .15);
+}
+
+.popular-dishes-container section:last-child {
+    border-right: none;
+}
+
+
+
+.popular-dishes-container section:first-child>img {
+    width: 170px;
+    height: auto;
+    margin-bottom: 18px;
+}
+
+.popular-dishes-container section:first-child p {
+    color: #cfcfcf;
+    font-size: 15px;
+    line-height: 26px;
+    margin-bottom: 22px;
+}
+
+
+
+.popular-dishes-socials {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.popular-dishes-socials a {
+    display: flex;
+}
+
+.popular-dishes-socials img {
+    width: 34px;
+    height: 34px;
+    transition: .3s;
+}
+
+
+
+
+.popular-dishes-container h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+
+.popular-dishes-container ul {
+    list-style: none;
+}
+
+.popular-dishes-container ul li {
+    margin-bottom: 14px;
+}
+
+.popular-dishes-container ul li a {
+    color: #d4d4d4;
+    text-decoration: none;
+    font-size: 15px;
+    transition: .3s;
+}
+
+.popular-dishes-container ul li a:hover {
+    color: #ff6b00;
+}
+
+/* Customer Service */
+
+.popular-dishes-container section:nth-child(3) li {
+    color: #d4d4d4;
+    font-size: 15px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.popular-dishes-container section:nth-child(3) li:hover {
+    color: #ff6b00;
+}
+
+
+
+.footer-container section:nth-child(4) p {
+    color: #d4d4d4;
+    font-size: 13px;
+    line-height: 28px;
+    margin-bottom: 10px;
+}
+
+
+
+.payment-icons {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.payment-icons img {
+    width: 55px;
+    height: auto;
+    background: #ffffff;
+    padding: 4px;
+    border-radius: 6px;
+}
+
+
+footer>p {
+    border-top: 1px solid rgba(255, 255, 255, .15);
+    text-align: center;
+    color: #bdbdbd;
+    padding: 18px 0;
+    font-size: 15px;
+}
+
+
+#popular-dishes {
+    background-color: #ffffff;
+    padding: 60px 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+}
+
+/*--------------------------------- Popular Dishes Section ---------------------------------*/
+
+/* Popular Dishes Section */
+
+#popular-dishes {
+    background-color: #ffffff;
+    padding: 60px 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+}
+
+/* Section Heading */
+
+#popular-dishes h2 {
+    width: 100%;
+    text-align: center;
+    font-size: 42px;
+    font-weight: 700;
+    color: #222222;
+    margin-bottom: 22px;
+    position: relative;
+}
+
+#popular-dishes h2::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 3px;
+    background-color: #ff6b00;
+    margin: 10px auto 0;
+}
+
+/* Dish Card */
+
+#popular-dishes article {
+    width: 225px;
+    background-color: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* Food Image */
+
+#popular-dishes article img {
+    width: 100%;
+    height: 135px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Dish Name */
+
+#popular-dishes article h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #222222;
+    margin: 10px 12px 6px;
+}
+
+/* Rating & Price */
+
+#popular-dishes .details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 12px 10px;
+}
+
+/* Ratings */
+
+#popular-dishes .ratings {
+    color: #f5b301;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* Review Count */
+
+#popular-dishes .ratings small {
+    color: #666666;
+    font-size: 12px;
+}
+
+/* Price */
+
+#popular-dishes .price {
+    color: #f44336;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* Hover Effect */
+
+#popular-dishes article:hover {
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.18);
+}
+
+/*---------------------------------Contact page CSS ---------------------------------------*/
+/* Contact Hero Section */
+
+#contact-hero {
+    background-image: url("../assets/images/contact-hero.png");
+
+    background-repeat: no-repeat;
+
+    background-position: 100% 85%;
+
+    background-size: cover;
+
+    height: 320px;
+
+    padding: 60px 80px;
+
+    text-align: left;
+}
+
+
+/* Contact Hero Heading */
+
+#contact-hero h2 {
+
+    color: #ffffff;
+    font-size: 52px;
+    font-weight: 700;
+    margin-bottom: 10px;
+
+}
+
+/* Highlight 'Us' */
+
+#contact-hero h2 span {
+
+    color: #ff6b00;
+
+}
+
+/* Contact Hero Subtitle */
+
+#contact-hero h3 {
+
+    color: #ffffff;
+    font-size: 19px;
+    font-weight: 500;
+    margin-bottom: 20px;
+
+}
+
+/* Contact Hero Decorative Line */
+
+#contact-hero hr {
+
+    width: 70px;
+    height: 4px;
+    background-color: #ff6b00;
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 25px;
+
+}
+
+/* Contact Hero Description */
+
+#contact-hero p {
+
+    color: #ffffff;
+    font-size: 18px;
+    line-height: 30px;
+    width: 460px;
+
+}
+
+
+/*--------------------------------- Contact Information Section ---------------------------------*/
+
+/* Section */
+
+#contact-info {
+    background: #ffffff;
+    /* padding:80px 60px; */
+    padding-top: 60px;
+    ;
+}
+
+/* Section Title */
+
+#contact-info .section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+/* Small Heading */
+
+#contact-info .section-title h4 {
+    color: #ff6b00;
+    font-size: 24px;
+    font-family: "Allura", cursive;
+    font-weight: 400;
+    margin-bottom: 6px;
+    position: relative;
+    display: inline-block;
+}
+
+#contact-info .section-title h4::before,
+#contact-info .section-title h4::after {
+    content: "";
+    width: 55px;
+    height: 2px;
+    background: #ff6b00;
+    position: absolute;
+    top: 50%;
+}
+
+#contact-info .section-title h4::before {
+    right: 105%;
+}
+
+#contact-info .section-title h4::after {
+    left: 105%;
+}
+
+/* Main Heading */
+
+#contact-info .section-title h2 {
+    font-size: 44px;
+    font-weight: 700;
+    color: #222222;
+}
+
+/* Cards Container */
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+}
+
+/* Contact Card */
+
+.contact-container article {
+    width: 280px;
+    background: #ffffff;
+    text-align: center;
+    padding: 35px 25px;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, .10);
+    height: 300px;
+}
+
+/* Main Icons */
+
+.contact-container article>img:first-child {
+    width: 70px;
+    height: 70px;
+    background: #fff2e8;
+    padding: 18px;
+    box-sizing: border-box;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+/* Card Heading */
+
+.contact-container article h3 {
+    font-size: 20px;
+    color: #222222;
+    margin-bottom: 15px;
+}
+
+/* Card Details */
+
+.contact-container article p {
+    font-size: 15px;
+    color: #555555;
+    line-height: 28px;
+    margin: 0;
+}
+
+/* Social Icons */
+
+.contact-container article a {
+    text-decoration: none;
+    margin: 0 5px;
+    display: inline-block;
+}
+
+.contact-container article a img {
+    width: 30px;
+    height: 30px;
+    margin-top: 8px;
+}
+
+/* Card Hover */
+
+.contact-container article:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .15);
+}
+
+
+
+
+
+
+
+
+/*================ Contact Details Section =================*/
+
+#contact-details {
+    width: 95%;
+    /* margin:60px auto; */
+    margin-top: 60px;
+    margin-left: 30px;
+    background: #fff8f4;
+    padding: 30px;
+    border-radius: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 35px;
+    box-sizing: border-box;
+}
+
+/*================ Left Column =================*/
+
+.left-column {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Business Hours Card */
+
+.business-card {
+    /* background:#ffffff; */
+    padding: 22px;
+    border-radius: 14px;
+    /* box-shadow:0 4px 12px rgba(0,0,0,.08); */
+}
+
+/* Heading */
+
+.business-card h2 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #222222;
+    margin-bottom: 10px;
+}
+
+/* Orange Line */
+
+.business-card hr {
+    width: 55px;
+    height: 3px;
+    background: #ff6b00;
+    border: none;
+    margin-bottom: 20px;
+}
+
+/* Content */
+
+.business-content {
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+}
+
+/* Clock Icon */
+
+.business-content img {
+    width: 48px;
+    height: 48px;
+    margin-top: 5px;
+}
+
+/* Table */
+
+.business-card table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.business-card td {
+    padding: 10px 0;
+    font-size: 14px;
+    color: #555555;
+}
+
+.business-card td:last-child {
+    text-align: right;
+    font-weight: 600;
+    color: #222222;
+}
